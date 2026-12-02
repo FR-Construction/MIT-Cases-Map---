@@ -109,12 +109,12 @@
         "Region": "North",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.42748,-67.10705",
-        "Stage Status": "11 - Structure Inspection",
+        "Stage Status": "12 - Substantial Inspection",
         "Subcontractor Name": "Constructora Yanmar, LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "184",
         "Subcontractor Date of Notice to Proceed": "2025-11-05",
-        "Days Left": "-77"
+        "Days Left": "-65"
     },
     {
         "Case ID": "PR-R3-11872",
@@ -910,19 +910,6 @@
         "Days Left": "15"
     },
     {
-        "Case ID": "PR-R3-12773",
-        "Municipality": "Ponce",
-        "Region": "South",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.07771,-66.67776",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "Rodca Contractor",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "70",
-        "Subcontractor Date of Notice to Proceed": "2026-11-02",
-        "Days Left": "2"
-    },
-    {
         "Case ID": "PR-EQK-00729",
         "Municipality": "Yauco",
         "Region": "South",
@@ -1370,7 +1357,7 @@
         "Region": "South",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.04344,-66.67824",
-        "Stage Status": "07 - Foundation Inspection",
+        "Stage Status": "08 - Walls Inspection (1st Level)",
         "Subcontractor Name": "Constructora Yanmar, LLC",
         "Model Home Design Selection": "Single-Story 4-Bedroom",
         "Days Since Last Milestone Inspection": "43",
@@ -1396,7 +1383,7 @@
         "Region": "South",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.03064,-66.49308",
-        "Stage Status": "08 - Walls Inspection (1st Level)",
+        "Stage Status": "11 - Structure Inspection",
         "Subcontractor Name": "QUARTZITE CONSTRUCTION LLC",
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "23",
@@ -1487,7 +1474,7 @@
         "Region": "South",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.05707,-66.45496",
-        "Stage Status": "04 - Construction - Started",
+        "Stage Status": "07 - Foundation Inspection",
         "Subcontractor Name": "3K MANAGEMENT & CONSTRUCTION",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "97",
@@ -1571,19 +1558,6 @@
         "Days Since Last Milestone Inspection": "23",
         "Subcontractor Date of Notice to Proceed": "2026-11-09",
         "Days Left": "165"
-    },
-    {
-        "Case ID": "PR-R3-19804",
-        "Municipality": "Lajas",
-        "Region": "South",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.03539,-66.97183",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "Constructora Yanmar, LLC",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "47",
-        "Subcontractor Date of Notice to Proceed": "2026-10-16",
-        "Days Left": "22"
     },
     {
         "Case ID": "PR-SFM-05453",
@@ -1675,19 +1649,6 @@
         "Days Since Last Milestone Inspection": "21",
         "Subcontractor Date of Notice to Proceed": "2026-11-11",
         "Days Left": "39"
-    },
-    {
-        "Case ID": "PR-SFM-01056",
-        "Municipality": "Mayag\u00fcez",
-        "Region": "South",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.17438,-67.17297",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "SUPER WORLD CONSTRUCTION & PAINTING CORP",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "128",
-        "Subcontractor Date of Notice to Proceed": "2026-07-27",
-        "Days Left": "-2"
     },
     {
         "Case ID": "PR-R3-09205",
