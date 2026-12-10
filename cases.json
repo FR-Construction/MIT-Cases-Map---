@@ -52,19 +52,6 @@
         "Days Left": "-119"
     },
     {
-        "Case ID": "PR-R3-25289 (BR)",
-        "Municipality": "Gu\u00e1nica",
-        "Region": "South",
-        "Award Type Equivalent": "Reconstruction",
-        "Coordinates": "17.96019,-66.93079",
-        "Stage Status": "12 - Substantial Inspection",
-        "Subcontractor Name": "OF Construction Corp",
-        "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
-        "Days Since Last Milestone Inspection": "72",
-        "Subcontractor Date of Notice to Proceed": "2006-04-01",
-        "Days Left": "-103"
-    },
-    {
         "Case ID": "PR-R3-24102",
         "Municipality": "Moca",
         "Region": "North",
@@ -83,7 +70,7 @@
         "Region": "North",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.50338,-67.02018",
-        "Stage Status": "07 - Foundation Inspection",
+        "Stage Status": "08 - Walls Inspection (1st Level)",
         "Subcontractor Name": "De Leon Contractor Group LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "34",
@@ -395,7 +382,7 @@
         "Region": "North",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.47804,-66.69698",
-        "Stage Status": "08 - Walls Inspection (1st Level)",
+        "Stage Status": "11 - Structure Inspection",
         "Subcontractor Name": "RODCA CONTRACTORS LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "31",
@@ -1062,7 +1049,7 @@
         "Subcontractor Name": "Domal Construction Group LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "57",
-        "Subcontractor Date of Notice to Proceed": "2026-10-14",
+        "Subcontractor Date of Notice to Proceed": "2026-11-05",
         "Days Left": "131"
     },
     {
@@ -1110,12 +1097,12 @@
         "Region": "South",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.03636,-66.8576",
-        "Stage Status": "11 - Structure Inspection",
+        "Stage Status": "12 - Substantial Inspection",
         "Subcontractor Name": "Engitech PR LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "141",
         "Subcontractor Date of Notice to Proceed": "2026-04-21",
-        "Days Left": "-33"
+        "Days Left": "-26"
     },
     {
         "Case ID": "PR-EQK-03013",
@@ -1513,7 +1500,7 @@
         "Region": "South",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.05681,-66.45376",
-        "Stage Status": "07 - Foundation Inspection",
+        "Stage Status": "08 - Walls Inspection (1st Level)",
         "Subcontractor Name": "QUARTZITE CONSTRUCTION LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "8",
@@ -1560,6 +1547,19 @@
         "Days Left": "151"
     },
     {
+        "Case ID": "PR-SFM-04970",
+        "Municipality": "Carolina",
+        "Region": "North",
+        "Award Type Equivalent": "Reconstruction",
+        "Coordinates": "18.36078,-65.92857",
+        "Stage Status": "04 - Construction - Started",
+        "Subcontractor Name": "Testing - Environmental Health & Safety Services\nAbatement - ENVIRO\n\n\n\n\n\n\n\n\n\n\n\n\nPV System Installation - F&R Construction Group, Inc.\nWS System Installation - F&R Construction Group, Inc.",
+        "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. B",
+        "Days Since Last Milestone Inspection": null,
+        "Subcontractor Date of Notice to Proceed": "2026-12-09",
+        "Days Left": "202"
+    },
+    {
         "Case ID": "PR-SFM-05254",
         "Municipality": "Morovis",
         "Region": "North",
@@ -1583,7 +1583,7 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. A (ADA)",
         "Days Since Last Milestone Inspection": "31",
         "Subcontractor Date of Notice to Proceed": "2026-11-09",
-        "Days Left": "157"
+        "Days Left": "159"
     },
     {
         "Case ID": "PR-SFM-05453",
@@ -1755,19 +1755,6 @@
         "Days Left": "36"
     },
     {
-        "Case ID": "PR-SFM-01510",
-        "Municipality": "San Sebasti\u00e1n",
-        "Region": "North",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.34023,-67.00435",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "Testing - AES\n\nDemolition - F&R Construction Group, Inc.\nAll Site - F&R Construction Group, Inc.",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "31",
-        "Subcontractor Date of Notice to Proceed": "2026-11-09",
-        "Days Left": "36"
-    },
-    {
         "Case ID": "PR-SFM-03407",
         "Municipality": "Mayag\u00fcez",
         "Region": "South",
@@ -1818,19 +1805,6 @@
         "Days Since Last Milestone Inspection": "15",
         "Subcontractor Date of Notice to Proceed": "2026-11-25",
         "Days Left": "60"
-    },
-    {
-        "Case ID": "PR-EQK-01185",
-        "Municipality": "Guayanilla",
-        "Region": "South",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.04579,-66.79071",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "PRIME RESTORATION SERVICES, LLC.",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "50",
-        "Subcontractor Date of Notice to Proceed": "2026-10-21",
-        "Days Left": "10"
     },
     {
         "Case ID": "PR-SFM-02952",
