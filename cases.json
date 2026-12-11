@@ -598,19 +598,6 @@
         "Days Left": "121"
     },
     {
-        "Case ID": "PR-R3-02792",
-        "Municipality": "San Juan",
-        "Region": "North",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.44549,-66.08057",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "RENEWAL ENERGY GROUP LLC",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "65",
-        "Subcontractor Date of Notice to Proceed": "2026-10-07",
-        "Days Left": "-5"
-    },
-    {
         "Case ID": "PR-R3-05854",
         "Municipality": "Aguas Buenas",
         "Region": "North",
@@ -1025,6 +1012,19 @@
         "Days Since Last Milestone Inspection": "23",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
         "Days Left": "96"
+    },
+    {
+        "Case ID": "PR-SFM-04593",
+        "Municipality": "Arecibo",
+        "Region": "North",
+        "Award Type Equivalent": "Reconstruction",
+        "Coordinates": "18.48415,-66.67717",
+        "Stage Status": "04 - Construction - Started",
+        "Subcontractor Name": "Testing - Environmental Health & Safety Services",
+        "Model Home Design Selection": "Single-Story 2-Bedroom",
+        "Days Since Last Milestone Inspection": null,
+        "Subcontractor Date of Notice to Proceed": "2026-12-11",
+        "Days Left": "187"
     },
     {
         "Case ID": "PR-SFM-04736",
