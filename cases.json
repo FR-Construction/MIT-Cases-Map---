@@ -1167,7 +1167,20 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. B",
         "Days Since Last Milestone Inspection": "60",
         "Subcontractor Date of Notice to Proceed": "2026-10-16",
-        "Days Left": "139"
+        "Days Left": "164"
+    },
+    {
+        "Case ID": "PR-SFM-03661",
+        "Municipality": "Cabo Rojo",
+        "Region": "South",
+        "Award Type Equivalent": "Reconstruction",
+        "Coordinates": "17.96934,-67.1897",
+        "Stage Status": "04 - Construction - Started",
+        "Subcontractor Name": "Testing - AES\n\n\n\n\n\n\n\n\n\n\n\n\n\nPV System Installation - F&R Construction Group, Inc.\nWS System Installation - F&R Construction Group, Inc.",
+        "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
+        "Days Since Last Milestone Inspection": null,
+        "Subcontractor Date of Notice to Proceed": "2026-12-15",
+        "Days Left": "196"
     },
     {
         "Case ID": "PR-SFM-05356",
@@ -1570,7 +1583,7 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. A (ADA)",
         "Days Since Last Milestone Inspection": "36",
         "Subcontractor Date of Notice to Proceed": "2026-11-09",
-        "Days Left": "154"
+        "Days Left": "167"
     },
     {
         "Case ID": "PR-SFM-05453",
@@ -1584,6 +1597,19 @@
         "Days Since Last Milestone Inspection": "29",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
         "Days Left": "31"
+    },
+    {
+        "Case ID": "PR-SFM-04955",
+        "Municipality": "San Germ\u00e1n",
+        "Region": "South",
+        "Award Type Equivalent": "Reconstruction",
+        "Coordinates": "18.07548,-66.9961",
+        "Stage Status": "04 - Construction - Started",
+        "Subcontractor Name": "Testing - AES\nAbatement - DEK\n\n\n\n\n\n\n\n\n\n\n\n\nPV System Installation - F&R Construction Group, Inc.\nWS System Installation - F&R Construction Group, Inc.",
+        "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
+        "Days Since Last Milestone Inspection": null,
+        "Subcontractor Date of Notice to Proceed": "2026-12-14",
+        "Days Left": "192"
     },
     {
         "Case ID": "PR-R3-19192",
