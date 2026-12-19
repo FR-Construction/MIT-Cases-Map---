@@ -10,7 +10,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "3",
         "Subcontractor Date of Notice to Proceed": "2026-09-28",
-        "Days Left": "155"
+        "Days Left": "154"
     },
     {
         "Case ID": "PR-EQK-00594",
@@ -36,7 +36,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "99",
         "Subcontractor Date of Notice to Proceed": "2026-04-27",
-        "Days Left": "-7"
+        "Days Left": "-8"
     },
     {
         "Case ID": "PR-SFM-01842",
@@ -57,12 +57,12 @@
         "Region": "North",
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "18.39567,-67.07105",
-        "Stage Status": "04 - Construction - Started",
+        "Stage Status": "07 - Foundation Inspection",
         "Subcontractor Name": "SUPER WORLD CONSTRUCTION & PAINTING CORP",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
-        "Days Since Last Milestone Inspection": "96",
+        "Days Since Last Milestone Inspection": "2",
         "Subcontractor Date of Notice to Proceed": "2026-09-17",
-        "Days Left": "147"
+        "Days Left": "146"
     },
     {
         "Case ID": "PR-R3-13835",
@@ -75,7 +75,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "11",
         "Subcontractor Date of Notice to Proceed": "2026-09-25",
-        "Days Left": "83"
+        "Days Left": "82"
     },
     {
         "Case ID": "PR-R3-04719",
@@ -101,7 +101,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "28"
+        "Days Left": "27"
     },
     {
         "Case ID": "PR-EQK-01123",
@@ -114,7 +114,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "136",
         "Subcontractor Date of Notice to Proceed": "2026-02-19",
-        "Days Left": "-61"
+        "Days Left": "-62"
     },
     {
         "Case ID": "PR-EQK-00946",
@@ -153,20 +153,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "177",
         "Subcontractor Date of Notice to Proceed": "2026-04-20",
-        "Days Left": "-5"
-    },
-    {
-        "Case ID": "PR-SFM-02842",
-        "Municipality": "Arecibo",
-        "Region": "North",
-        "Award Type Equivalent": "Reconstruction",
-        "Coordinates": "18.45875,-66.73754",
-        "Stage Status": "12 - Substantial Inspection",
-        "Subcontractor Name": "Rodca Contractor",
-        "Model Home Design Selection": "Single-Story 2-Bedroom",
-        "Days Since Last Milestone Inspection": "117",
-        "Subcontractor Date of Notice to Proceed": "2025-10-31",
-        "Days Left": "-46"
+        "Days Left": "-6"
     },
     {
         "Case ID": "PR-SFM-02910",
@@ -179,20 +166,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "11",
         "Subcontractor Date of Notice to Proceed": "2026-12-08",
-        "Days Left": "207"
-    },
-    {
-        "Case ID": "PR-SFM-02916",
-        "Municipality": "Arecibo",
-        "Region": "North",
-        "Award Type Equivalent": "Reconstruction",
-        "Coordinates": "18.44363,-66.65529",
-        "Stage Status": "12 - Substantial Inspection",
-        "Subcontractor Name": "Torres Development LLC",
-        "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. B",
-        "Days Since Last Milestone Inspection": "117",
-        "Subcontractor Date of Notice to Proceed": "2025-09-12",
-        "Days Left": "-120"
+        "Days Left": "206"
     },
     {
         "Case ID": "PR-SFM-02923",
@@ -231,7 +205,7 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. B",
         "Days Since Last Milestone Inspection": "92",
         "Subcontractor Date of Notice to Proceed": "2026-05-18",
-        "Days Left": "-10"
+        "Days Left": "-11"
     },
     {
         "Case ID": "PR-SFM-02952",
@@ -247,19 +221,6 @@
         "Days Left": "44"
     },
     {
-        "Case ID": "PR-SFM-02953",
-        "Municipality": "Arecibo",
-        "Region": "North",
-        "Award Type Equivalent": "Reconstruction",
-        "Coordinates": "18.48825,-66.63818",
-        "Stage Status": "12 - Substantial Inspection",
-        "Subcontractor Name": "Marcelo Electro Inc.",
-        "Model Home Design Selection": "Single-Story 2-Bedroom",
-        "Days Since Last Milestone Inspection": "89",
-        "Subcontractor Date of Notice to Proceed": "2025-12-23",
-        "Days Left": "-87"
-    },
-    {
         "Case ID": "PR-SFM-02980",
         "Municipality": "Arecibo",
         "Region": "North",
@@ -270,7 +231,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "85",
         "Subcontractor Date of Notice to Proceed": "2026-07-20",
-        "Days Left": "56"
+        "Days Left": "55"
     },
     {
         "Case ID": "PR-SFM-02999",
@@ -286,19 +247,6 @@
         "Days Left": "4"
     },
     {
-        "Case ID": "PR-SFM-03025",
-        "Municipality": "Arecibo",
-        "Region": "North",
-        "Award Type Equivalent": "Reconstruction",
-        "Coordinates": "18.43793,-66.76117",
-        "Stage Status": "12 - Substantial Inspection",
-        "Subcontractor Name": "Marcelo Electro Inc.",
-        "Model Home Design Selection": "Single-Story 2-Bedroom",
-        "Days Since Last Milestone Inspection": "96",
-        "Subcontractor Date of Notice to Proceed": "2026-01-29",
-        "Days Left": "-9"
-    },
-    {
         "Case ID": "PR-R3-01809",
         "Municipality": "Morovis",
         "Region": "North",
@@ -309,7 +257,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "393",
         "Subcontractor Date of Notice to Proceed": "2025-11-21",
-        "Days Left": "-332"
+        "Days Left": "-333"
     },
     {
         "Case ID": "PR-R3-04140",
@@ -322,7 +270,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "31",
         "Subcontractor Date of Notice to Proceed": "2026-11-18",
-        "Days Left": "30"
+        "Days Left": "29"
     },
     {
         "Case ID": "PR-R3-26472 (BR)",
@@ -335,7 +283,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "369",
         "Subcontractor Date of Notice to Proceed": "2025-12-15",
-        "Days Left": "-296"
+        "Days Left": "-297"
     },
     {
         "Case ID": "PR-R3-25531",
@@ -348,7 +296,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "96",
         "Subcontractor Date of Notice to Proceed": "2026-07-14",
-        "Days Left": "46"
+        "Days Left": "45"
     },
     {
         "Case ID": "PR-R3-07131",
@@ -361,7 +309,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "11",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
-        "Days Left": "129"
+        "Days Left": "128"
     },
     {
         "Case ID": "PR-R3-07237",
@@ -374,7 +322,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "115",
         "Subcontractor Date of Notice to Proceed": "2026-05-11",
-        "Days Left": "-9"
+        "Days Left": "-10"
     },
     {
         "Case ID": "PR-EQK-00610",
@@ -387,7 +335,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "136",
         "Subcontractor Date of Notice to Proceed": "2026-02-19",
-        "Days Left": "-84"
+        "Days Left": "-85"
     },
     {
         "Case ID": "PR-EQK-00667",
@@ -400,7 +348,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "66",
         "Subcontractor Date of Notice to Proceed": "2026-06-15",
-        "Days Left": "-73"
+        "Days Left": "-74"
     },
     {
         "Case ID": "PR-EQK-03012",
@@ -413,7 +361,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "82",
         "Subcontractor Date of Notice to Proceed": "2026-04-07",
-        "Days Left": "-31"
+        "Days Left": "-32"
     },
     {
         "Case ID": "PR-R3-01373",
@@ -439,7 +387,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "53",
         "Subcontractor Date of Notice to Proceed": "2026-06-19",
-        "Days Left": "51"
+        "Days Left": "50"
     },
     {
         "Case ID": "PR-EQK-00465",
@@ -452,7 +400,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "50",
         "Subcontractor Date of Notice to Proceed": "2026-10-30",
-        "Days Left": "198"
+        "Days Left": "197"
     },
     {
         "Case ID": "PR-EQK-00499",
@@ -465,7 +413,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "68",
         "Subcontractor Date of Notice to Proceed": "2026-03-26",
-        "Days Left": "-25"
+        "Days Left": "-26"
     },
     {
         "Case ID": "PR-EQK-00511",
@@ -478,7 +426,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "57",
         "Subcontractor Date of Notice to Proceed": "2026-10-23",
-        "Days Left": "163"
+        "Days Left": "162"
     },
     {
         "Case ID": "PR-EQK-00565",
@@ -517,20 +465,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "85",
         "Subcontractor Date of Notice to Proceed": "2026-10-13",
-        "Days Left": "143"
-    },
-    {
-        "Case ID": "PR-EQK-00964",
-        "Municipality": "Gu\u00e1nica",
-        "Region": "South",
-        "Award Type Equivalent": "Reconstruction",
-        "Coordinates": "17.97946,-66.88543",
-        "Stage Status": "12 - Substantial Inspection",
-        "Subcontractor Name": "F&R Construction Group, Inc.",
-        "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
-        "Days Since Last Milestone Inspection": "80",
-        "Subcontractor Date of Notice to Proceed": "2026-05-21",
-        "Days Left": "17"
+        "Days Left": "142"
     },
     {
         "Case ID": "PR-EQK-00973",
@@ -556,7 +491,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "54",
         "Subcontractor Date of Notice to Proceed": "2026-10-26",
-        "Days Left": "181"
+        "Days Left": "180"
     },
     {
         "Case ID": "PR-EQK-01224",
@@ -569,7 +504,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "17",
         "Subcontractor Date of Notice to Proceed": "2026-10-13",
-        "Days Left": "114"
+        "Days Left": "113"
     },
     {
         "Case ID": "PR-R3-08556",
@@ -582,7 +517,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "263",
         "Subcontractor Date of Notice to Proceed": "2026-04-13",
-        "Days Left": "-164"
+        "Days Left": "-165"
     },
     {
         "Case ID": "PR-SFM-02262",
@@ -595,7 +530,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "40",
         "Subcontractor Date of Notice to Proceed": "2026-11-09",
-        "Days Left": "28"
+        "Days Left": "27"
     },
     {
         "Case ID": "PR-R3-00123",
@@ -608,7 +543,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "460",
         "Subcontractor Date of Notice to Proceed": "2025-09-18",
-        "Days Left": "-459"
+        "Days Left": "-460"
     },
     {
         "Case ID": "PR-EQK-00646",
@@ -621,7 +556,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "220",
         "Subcontractor Date of Notice to Proceed": "2025-01-27",
-        "Days Left": "-98"
+        "Days Left": "-99"
     },
     {
         "Case ID": "PR-EQK-00676",
@@ -634,7 +569,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "205",
         "Subcontractor Date of Notice to Proceed": "2026-02-18",
-        "Days Left": "-71"
+        "Days Left": "-72"
     },
     {
         "Case ID": "PR-EQK-00832",
@@ -647,7 +582,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "68",
         "Subcontractor Date of Notice to Proceed": "2026-04-09",
-        "Days Left": "-29"
+        "Days Left": "-30"
     },
     {
         "Case ID": "PR-EQK-00835",
@@ -660,7 +595,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "222",
         "Subcontractor Date of Notice to Proceed": "2026-01-14",
-        "Days Left": "-133"
+        "Days Left": "-134"
     },
     {
         "Case ID": "PR-EQK-00951",
@@ -673,7 +608,7 @@
         "Model Home Design Selection": "Two-Story 4-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "5",
         "Subcontractor Date of Notice to Proceed": "2026-06-02",
-        "Days Left": "42"
+        "Days Left": "41"
     },
     {
         "Case ID": "PR-EQK-01131",
@@ -686,7 +621,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "19",
         "Subcontractor Date of Notice to Proceed": "2026-11-30",
-        "Days Left": "207"
+        "Days Left": "206"
     },
     {
         "Case ID": "PR-R3-26215",
@@ -699,7 +634,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "24",
         "Subcontractor Date of Notice to Proceed": "2026-07-10",
-        "Days Left": "89"
+        "Days Left": "88"
     },
     {
         "Case ID": "PR-BR-50495",
@@ -712,7 +647,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "171",
         "Subcontractor Date of Notice to Proceed": "2026-02-24",
-        "Days Left": "-57"
+        "Days Left": "-58"
     },
     {
         "Case ID": "PR-R3-09808",
@@ -738,7 +673,7 @@
         "Model Home Design Selection": "Two-Story 4-Bedroom",
         "Days Since Last Milestone Inspection": "26",
         "Subcontractor Date of Notice to Proceed": "2026-11-23",
-        "Days Left": "216"
+        "Days Left": "215"
     },
     {
         "Case ID": "PR-R3-25372",
@@ -751,7 +686,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "120",
         "Subcontractor Date of Notice to Proceed": "2026-01-27",
-        "Days Left": "-61"
+        "Days Left": "-62"
     },
     {
         "Case ID": "PR-SFM-03059",
@@ -764,7 +699,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "50",
         "Subcontractor Date of Notice to Proceed": "2026-02-02",
-        "Days Left": "-15"
+        "Days Left": "-16"
     },
     {
         "Case ID": "PR-SFM-03109",
@@ -790,7 +725,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "102",
         "Subcontractor Date of Notice to Proceed": "2026-03-09",
-        "Days Left": "-78"
+        "Days Left": "-79"
     },
     {
         "Case ID": "PR-SFM-03113",
@@ -803,7 +738,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "148",
         "Subcontractor Date of Notice to Proceed": "2026-04-24",
-        "Days Left": "-18"
+        "Days Left": "-19"
     },
     {
         "Case ID": "PR-SFM-03172",
@@ -816,7 +751,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "185",
         "Subcontractor Date of Notice to Proceed": "2026-03-06",
-        "Days Left": "-58"
+        "Days Left": "-59"
     },
     {
         "Case ID": "PR-SFM-03341",
@@ -829,7 +764,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "124",
         "Subcontractor Date of Notice to Proceed": "2026-05-08",
-        "Days Left": "-15"
+        "Days Left": "-16"
     },
     {
         "Case ID": "PR-SFM-02181",
@@ -842,7 +777,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "67",
         "Subcontractor Date of Notice to Proceed": "2026-07-15",
-        "Days Left": "42"
+        "Days Left": "41"
     },
     {
         "Case ID": "PR-EQK-00814",
@@ -855,7 +790,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "60",
         "Subcontractor Date of Notice to Proceed": "2026-05-20",
-        "Days Left": "-1"
+        "Days Left": "-2"
     },
     {
         "Case ID": "PR-EQK-00729",
@@ -868,7 +803,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "134",
         "Subcontractor Date of Notice to Proceed": "2026-05-06",
-        "Days Left": "-31"
+        "Days Left": "-32"
     },
     {
         "Case ID": "PR-SFM-02602",
@@ -881,7 +816,7 @@
         "Model Home Design Selection": "Two-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "38",
         "Subcontractor Date of Notice to Proceed": "2026-03-26",
-        "Days Left": "-32"
+        "Days Left": "-33"
     },
     {
         "Case ID": "PR-SFM-03064",
@@ -894,7 +829,7 @@
         "Model Home Design Selection": "Two-Story 3-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "50",
         "Subcontractor Date of Notice to Proceed": "2026-10-30",
-        "Days Left": "200"
+        "Days Left": "199"
     },
     {
         "Case ID": "PR-SFM-03075",
@@ -907,7 +842,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "86",
         "Subcontractor Date of Notice to Proceed": "2026-06-03",
-        "Days Left": "-9"
+        "Days Left": "-10"
     },
     {
         "Case ID": "PR-SFM-03528",
@@ -920,7 +855,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "32",
         "Subcontractor Date of Notice to Proceed": "2026-11-17",
-        "Days Left": "184"
+        "Days Left": "183"
     },
     {
         "Case ID": "PR-SFM-03563",
@@ -933,7 +868,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "32",
         "Subcontractor Date of Notice to Proceed": "2026-11-17",
-        "Days Left": "170"
+        "Days Left": "169"
     },
     {
         "Case ID": "PR-SFM-03657",
@@ -946,7 +881,7 @@
         "Model Home Design Selection": "Two-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "68",
         "Subcontractor Date of Notice to Proceed": "2026-11-02",
-        "Days Left": "172"
+        "Days Left": "171"
     },
     {
         "Case ID": "PR-SFM-03768",
@@ -959,7 +894,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "12",
         "Subcontractor Date of Notice to Proceed": "2026-12-07",
-        "Days Left": "190"
+        "Days Left": "189"
     },
     {
         "Case ID": "PR-SFM-04131",
@@ -972,7 +907,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "52",
         "Subcontractor Date of Notice to Proceed": "2026-10-28",
-        "Days Left": "162"
+        "Days Left": "161"
     },
     {
         "Case ID": "PR-SFM-04512",
@@ -985,7 +920,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "8",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
-        "Days Left": "89"
+        "Days Left": "88"
     },
     {
         "Case ID": "PR-SFM-04593",
@@ -998,7 +933,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "8",
         "Subcontractor Date of Notice to Proceed": "2026-12-11",
-        "Days Left": "180"
+        "Days Left": "179"
     },
     {
         "Case ID": "PR-SFM-04736",
@@ -1011,7 +946,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "37",
         "Subcontractor Date of Notice to Proceed": "2026-11-12",
-        "Days Left": "154"
+        "Days Left": "153"
     },
     {
         "Case ID": "PR-SFM-04761",
@@ -1024,7 +959,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "66",
         "Subcontractor Date of Notice to Proceed": "2026-11-05",
-        "Days Left": "123"
+        "Days Left": "122"
     },
     {
         "Case ID": "PR-SFM-04765",
@@ -1037,7 +972,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "19",
         "Subcontractor Date of Notice to Proceed": "2026-11-30",
-        "Days Left": "177"
+        "Days Left": "176"
     },
     {
         "Case ID": "PR-SFM-00673",
@@ -1050,7 +985,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "28"
+        "Days Left": "27"
     },
     {
         "Case ID": "PR-BR-00454",
@@ -1063,7 +998,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "197",
         "Subcontractor Date of Notice to Proceed": "2026-06-05",
-        "Days Left": "31"
+        "Days Left": "30"
     },
     {
         "Case ID": "PR-EQK-00876",
@@ -1089,7 +1024,7 @@
         "Model Home Design Selection": "Single-Story 4-Bedroom",
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-05-20",
-        "Days Left": "-20"
+        "Days Left": "-21"
     },
     {
         "Case ID": "PR-EQK-00796",
@@ -1102,7 +1037,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "39",
         "Subcontractor Date of Notice to Proceed": "2026-11-10",
-        "Days Left": "159"
+        "Days Left": "158"
     },
     {
         "Case ID": "PR-SFM-05130",
@@ -1115,7 +1050,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "31",
         "Subcontractor Date of Notice to Proceed": "2026-10-08",
-        "Days Left": "120"
+        "Days Left": "119"
     },
     {
         "Case ID": "PR-SFM-04581",
@@ -1128,7 +1063,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "71",
         "Subcontractor Date of Notice to Proceed": "2026-08-04",
-        "Days Left": "42"
+        "Days Left": "41"
     },
     {
         "Case ID": "PR-SFM-02974",
@@ -1141,7 +1076,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "8",
         "Subcontractor Date of Notice to Proceed": "2026-09-16",
-        "Days Left": "116"
+        "Days Left": "115"
     },
     {
         "Case ID": "PR-SFM-02752",
@@ -1154,7 +1089,7 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. B",
         "Days Since Last Milestone Inspection": "64",
         "Subcontractor Date of Notice to Proceed": "2026-10-16",
-        "Days Left": "161"
+        "Days Left": "160"
     },
     {
         "Case ID": "PR-SFM-03661",
@@ -1167,7 +1102,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "4",
         "Subcontractor Date of Notice to Proceed": "2026-12-15",
-        "Days Left": "193"
+        "Days Left": "192"
     },
     {
         "Case ID": "PR-SFM-05356",
@@ -1180,7 +1115,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "15",
         "Subcontractor Date of Notice to Proceed": "2026-09-10",
-        "Days Left": "104"
+        "Days Left": "103"
     },
     {
         "Case ID": "PR-SFM-04595",
@@ -1193,7 +1128,7 @@
         "Model Home Design Selection": "Two-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "15",
         "Subcontractor Date of Notice to Proceed": "2026-07-14",
-        "Days Left": "77"
+        "Days Left": "76"
     },
     {
         "Case ID": "PR-SFM-03490",
@@ -1206,7 +1141,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "86",
         "Subcontractor Date of Notice to Proceed": "2026-10-13",
-        "Days Left": "123"
+        "Days Left": "122"
     },
     {
         "Case ID": "PR-SFM-04073",
@@ -1219,7 +1154,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "19",
         "Subcontractor Date of Notice to Proceed": "2026-09-01",
-        "Days Left": "121"
+        "Days Left": "120"
     },
     {
         "Case ID": "PR-SFM-04409",
@@ -1232,7 +1167,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "58",
         "Subcontractor Date of Notice to Proceed": "2026-05-29",
-        "Days Left": "40"
+        "Days Left": "39"
     },
     {
         "Case ID": "PR-SFM-05247",
@@ -1245,7 +1180,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "61",
         "Subcontractor Date of Notice to Proceed": "2026-10-19",
-        "Days Left": "140"
+        "Days Left": "139"
     },
     {
         "Case ID": "PR-SFM-04312",
@@ -1258,7 +1193,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "88",
         "Subcontractor Date of Notice to Proceed": "2026-10-13",
-        "Days Left": "146"
+        "Days Left": "145"
     },
     {
         "Case ID": "PR-SFM-04324",
@@ -1271,7 +1206,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "32",
         "Subcontractor Date of Notice to Proceed": "2026-11-17",
-        "Days Left": "164"
+        "Days Left": "163"
     },
     {
         "Case ID": "PR-SFM-04809",
@@ -1284,7 +1219,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "57",
         "Subcontractor Date of Notice to Proceed": "2026-10-23",
-        "Days Left": "156"
+        "Days Left": "155"
     },
     {
         "Case ID": "PR-SFM-04915",
@@ -1297,7 +1232,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "113",
         "Subcontractor Date of Notice to Proceed": "2026-10-13",
-        "Days Left": "116"
+        "Days Left": "115"
     },
     {
         "Case ID": "PR-SFM-04792",
@@ -1310,7 +1245,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "81",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
-        "Days Left": "112"
+        "Days Left": "111"
     },
     {
         "Case ID": "PR-EQK-01195",
@@ -1323,7 +1258,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "31",
         "Subcontractor Date of Notice to Proceed": "2026-11-18",
-        "Days Left": "159"
+        "Days Left": "158"
     },
     {
         "Case ID": "PR-R3-04902",
@@ -1336,7 +1271,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "8",
         "Subcontractor Date of Notice to Proceed": "2026-09-01",
-        "Days Left": "81"
+        "Days Left": "80"
     },
     {
         "Case ID": "PR-R3-15230",
@@ -1349,7 +1284,7 @@
         "Model Home Design Selection": "Single-Story 4-Bedroom",
         "Days Since Last Milestone Inspection": "19",
         "Subcontractor Date of Notice to Proceed": "2026-09-01",
-        "Days Left": "83"
+        "Days Left": "82"
     },
     {
         "Case ID": "PR-R3-22745",
@@ -1362,7 +1297,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "18",
         "Subcontractor Date of Notice to Proceed": "2026-09-01",
-        "Days Left": "72"
+        "Days Left": "71"
     },
     {
         "Case ID": "PR-R3-13268",
@@ -1375,7 +1310,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "19",
         "Subcontractor Date of Notice to Proceed": "2026-10-05",
-        "Days Left": "99"
+        "Days Left": "98"
     },
     {
         "Case ID": "PR-SFM-03648",
@@ -1388,7 +1323,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "24",
         "Subcontractor Date of Notice to Proceed": "2026-10-12",
-        "Days Left": "139"
+        "Days Left": "138"
     },
     {
         "Case ID": "PR-SFM-04034",
@@ -1401,7 +1336,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "85",
         "Subcontractor Date of Notice to Proceed": "2026-07-27",
-        "Days Left": "42"
+        "Days Left": "41"
     },
     {
         "Case ID": "PR-SFM-04534",
@@ -1414,7 +1349,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (ADA)",
         "Days Since Last Milestone Inspection": "3",
         "Subcontractor Date of Notice to Proceed": "2026-09-21",
-        "Days Left": "100"
+        "Days Left": "99"
     },
     {
         "Case ID": "PR-SFM-04656",
@@ -1427,7 +1362,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "11",
         "Subcontractor Date of Notice to Proceed": "2026-12-08",
-        "Days Left": "213"
+        "Days Left": "212"
     },
     {
         "Case ID": "PR-SFM-04749",
@@ -1440,7 +1375,7 @@
         "Model Home Design Selection": "Two-Story 4-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "64",
         "Subcontractor Date of Notice to Proceed": "2026-10-16",
-        "Days Left": "174"
+        "Days Left": "173"
     },
     {
         "Case ID": "PR-SFM-04782",
@@ -1453,7 +1388,7 @@
         "Model Home Design Selection": "Single-Story 4-Bedroom",
         "Days Since Last Milestone Inspection": "36",
         "Subcontractor Date of Notice to Proceed": "2026-07-21",
-        "Days Left": "34"
+        "Days Left": "33"
     },
     {
         "Case ID": "PR-SFM-05438",
@@ -1466,7 +1401,7 @@
         "Model Home Design Selection": "Single-Story 3-Bedroom",
         "Days Since Last Milestone Inspection": "17",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
-        "Days Left": "88"
+        "Days Left": "87"
     },
     {
         "Case ID": "PR-SFM-05399",
@@ -1479,7 +1414,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "19",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
-        "Days Left": "97"
+        "Days Left": "96"
     },
     {
         "Case ID": "PR-SFM-04500",
@@ -1492,7 +1427,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "12",
         "Subcontractor Date of Notice to Proceed": "2026-10-21",
-        "Days Left": "126"
+        "Days Left": "125"
     },
     {
         "Case ID": "PR-SFM-00332",
@@ -1505,7 +1440,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "178"
+        "Days Left": "177"
     },
     {
         "Case ID": "PR-EQK-00807",
@@ -1518,7 +1453,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "81",
         "Subcontractor Date of Notice to Proceed": "2026-09-29",
-        "Days Left": "107"
+        "Days Left": "106"
     },
     {
         "Case ID": "PR-SFM-04326",
@@ -1531,7 +1466,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "60",
         "Subcontractor Date of Notice to Proceed": "2026-10-20",
-        "Days Left": "143"
+        "Days Left": "142"
     },
     {
         "Case ID": "PR-SFM-04970",
@@ -1544,7 +1479,7 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. B",
         "Days Since Last Milestone Inspection": "10",
         "Subcontractor Date of Notice to Proceed": "2026-12-09",
-        "Days Left": "194"
+        "Days Left": "193"
     },
     {
         "Case ID": "PR-SFM-05254",
@@ -1557,7 +1492,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "60",
         "Subcontractor Date of Notice to Proceed": "2026-10-20",
-        "Days Left": "149"
+        "Days Left": "148"
     },
     {
         "Case ID": "PR-SFM-05843",
@@ -1570,7 +1505,7 @@
         "Model Home Design Selection": "One-Story 2-Bedroom (Compact/Narrow) Mod. A (ADA)",
         "Days Since Last Milestone Inspection": "40",
         "Subcontractor Date of Notice to Proceed": "2026-11-09",
-        "Days Left": "164"
+        "Days Left": "163"
     },
     {
         "Case ID": "PR-SFM-04955",
@@ -1583,7 +1518,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "5",
         "Subcontractor Date of Notice to Proceed": "2026-12-14",
-        "Days Left": "189"
+        "Days Left": "188"
     },
     {
         "Case ID": "PR-R3-19192",
@@ -1596,7 +1531,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "38",
         "Subcontractor Date of Notice to Proceed": "2026-11-11",
-        "Days Left": "23"
+        "Days Left": "22"
     },
     {
         "Case ID": "PR-SFM-00124",
@@ -1609,20 +1544,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "28"
-    },
-    {
-        "Case ID": "PR-SFM-01657",
-        "Municipality": "Toa Baja",
-        "Region": "North",
-        "Award Type Equivalent": "Relocation",
-        "Coordinates": "18.4281,-66.23834",
-        "Stage Status": "04 - Construction - Started",
-        "Subcontractor Name": "3K Management & Construction LLC",
-        "Model Home Design Selection": null,
-        "Days Since Last Milestone Inspection": "33",
-        "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "28"
+        "Days Left": "27"
     },
     {
         "Case ID": "PR-SFM-02146",
@@ -1635,7 +1557,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-23",
-        "Days Left": "28"
+        "Days Left": "27"
     },
     {
         "Case ID": "PR-R3-09205",
@@ -1648,7 +1570,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "38",
         "Subcontractor Date of Notice to Proceed": "2026-11-11",
-        "Days Left": "23"
+        "Days Left": "22"
     },
     {
         "Case ID": "PR-SFM-02124",
@@ -1661,7 +1583,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "59",
         "Subcontractor Date of Notice to Proceed": "2026-10-21",
-        "Days Left": "2"
+        "Days Left": "1"
     },
     {
         "Case ID": "PR-SFM-05429",
@@ -1674,7 +1596,7 @@
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "183"
+        "Days Left": "182"
     },
     {
         "Case ID": "PR-R3-03840 (BR)",
@@ -1687,7 +1609,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "52",
         "Subcontractor Date of Notice to Proceed": "2026-11-04",
-        "Days Left": "9"
+        "Days Left": "8"
     },
     {
         "Case ID": "PR-SFM-02936",
@@ -1700,7 +1622,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "33",
         "Subcontractor Date of Notice to Proceed": "2026-11-16",
-        "Days Left": "28"
+        "Days Left": "27"
     },
     {
         "Case ID": "PR-SFM-03407",
@@ -1713,7 +1635,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "24",
         "Subcontractor Date of Notice to Proceed": "2026-11-25",
-        "Days Left": "52"
+        "Days Left": "51"
     },
     {
         "Case ID": "PR-SFM-00884",
@@ -1726,7 +1648,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "36",
         "Subcontractor Date of Notice to Proceed": "2026-11-30",
-        "Days Left": "37"
+        "Days Left": "36"
     },
     {
         "Case ID": "PR-SFM-01291",
@@ -1739,7 +1661,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "24",
         "Subcontractor Date of Notice to Proceed": "2026-11-25",
-        "Days Left": "54"
+        "Days Left": "53"
     },
     {
         "Case ID": "PR-SFM-03394",
@@ -1752,7 +1674,7 @@
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "24",
         "Subcontractor Date of Notice to Proceed": "2026-11-25",
-        "Days Left": "52"
+        "Days Left": "51"
     },
     {
         "Case ID": "PR-SFM-02952",
