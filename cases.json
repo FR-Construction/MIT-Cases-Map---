@@ -409,7 +409,7 @@
         "Award Type Equivalent": "Reconstruction",
         "Coordinates": "17.96116,-66.93376",
         "Stage Status": "11 - Structure Inspection",
-        "Subcontractor Name": "Y.E TRANSPORT LLC",
+        "Subcontractor Name": "SANTIAGO ELECTRIC & GENERAL CONTRACTOR INC\nY.E TRANSPORT LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom",
         "Days Since Last Milestone Inspection": "70",
         "Subcontractor Date of Notice to Proceed": "2026-03-26",
@@ -1153,7 +1153,7 @@
         "Subcontractor Name": "Pinnacle Developments LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "90",
-        "Subcontractor Date of Notice to Proceed": "2026-10-13",
+        "Subcontractor Date of Notice to Proceed": "2026-10-06",
         "Days Left": "143"
     },
     {
@@ -1192,7 +1192,7 @@
         "Subcontractor Name": "Pinnacle Developments LLC",
         "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
         "Days Since Last Milestone Inspection": "115",
-        "Subcontractor Date of Notice to Proceed": "2026-10-13",
+        "Subcontractor Date of Notice to Proceed": "2026-10-06",
         "Days Left": "113"
     },
     {
@@ -1298,6 +1298,19 @@
         "Days Since Last Milestone Inspection": "87",
         "Subcontractor Date of Notice to Proceed": "2026-07-27",
         "Days Left": "39"
+    },
+    {
+        "Case ID": "PR-SFM-04466",
+        "Municipality": "Juana D\u00edaz",
+        "Region": "South",
+        "Award Type Equivalent": "Reconstruction",
+        "Coordinates": "18.03446,-66.49561",
+        "Stage Status": "04 - Construction - Started",
+        "Subcontractor Name": "Testing - Environmental Health & Safety Services\n\n\n\n\n\n\n\n\n\n\n\n\n\nPV System Installation - F&R Construction Group, Inc.",
+        "Model Home Design Selection": "Single-Story 2-Bedroom (RAR)",
+        "Days Since Last Milestone Inspection": null,
+        "Subcontractor Date of Notice to Proceed": "2026-12-21",
+        "Days Left": "191"
     },
     {
         "Case ID": "PR-SFM-04534",
@@ -1456,6 +1469,19 @@
         "Days Left": "146"
     },
     {
+        "Case ID": "PR-SFM-03252",
+        "Municipality": "Ciales",
+        "Region": "North",
+        "Award Type Equivalent": "Reconstruction",
+        "Coordinates": "18.28811,-66.54235",
+        "Stage Status": "04 - Construction - Started",
+        "Subcontractor Name": "Testing - AES\n\n\n\n\n\n\n\n\n\n\n\n\n\nPV System Installation - F&R Construction Group, Inc.\nWS System Installation - F&R Construction Group, Inc.",
+        "Model Home Design Selection": "Single-Story 2-Bedroom",
+        "Days Since Last Milestone Inspection": null,
+        "Subcontractor Date of Notice to Proceed": "2026-12-21",
+        "Days Left": "194"
+    },
+    {
         "Case ID": "PR-SFM-05843",
         "Municipality": "Arecibo",
         "Region": "North",
@@ -1504,7 +1530,7 @@
         "Subcontractor Name": "SANTIAGO ELECTRIC & GENERAL CONTRACTO INC",
         "Model Home Design Selection": null,
         "Days Since Last Milestone Inspection": "35",
-        "Subcontractor Date of Notice to Proceed": "2026-11-16",
+        "Subcontractor Date of Notice to Proceed": "2026-12-15",
         "Days Left": "25"
     },
     {
